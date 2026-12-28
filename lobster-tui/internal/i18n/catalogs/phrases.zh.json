@@ -934,7 +934,7 @@
   "[bold white]Enter your Ollama Cloud API key[/bold white]": "[bold white]请输入你的 Ollama Cloud API 密钥[/bold white]",
   "[green]✓ Ollama Cloud provider configured[/green]": "[green]✓ 已配置 Ollama Cloud 模型服务[/green]",
   "\n[bold white]🔀 TrustedRouter Configuration[/bold white]": "\n[bold white]🔀 TrustedRouter 配置[/bold white]",
-  "Get your API key from: [link]https://trustedrouter.com/console/api-keys?utm_source=lobster-ai[/link]\n": "获取 API 密钥：[link]https://trustedrouter.com/console/api-keys?utm_source=lobster-ai[/link]\n",
+  "Get your API key from: [link]https://trustedrouter.com/console/api-keys[/link]\n": "获取 API 密钥：[link]https://trustedrouter.com/console/api-keys[/link]\n",
   "[bold white]Enter your TrustedRouter API key[/bold white]": "[bold white]请输入你的 TrustedRouter API 密钥[/bold white]",
   "[green]✓ TrustedRouter provider configured[/green]": "[green]✓ 已配置 TrustedRouter 模型服务[/green]",
   "AWS Access Key ID": "AWS 访问密钥 ID",

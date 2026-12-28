@@ -4493,7 +4493,7 @@ def init_impl(
             )
             console.print(
                 h(
-                    "Get your API key from: [link]https://trustedrouter.com/console/api-keys?utm_source=lobster-ai[/link]\n"
+                    "Get your API key from: [link]https://trustedrouter.com/console/api-keys[/link]\n"
                 )
             )
             api_key = _ask_required(

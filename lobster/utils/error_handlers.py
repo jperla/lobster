@@ -34,7 +34,7 @@ _RATE_LIMIT_DOC_URLS: Dict[str, str] = {
     "openai": "https://platform.openai.com/docs/guides/rate-limits",
     "openrouter": "https://openrouter.ai/docs/api-reference/limits",
     "nebius": "https://docs.nebius.com/studio/inference/quotas-limits",
-    "trustedrouter": "https://trustedrouter.com/docs?utm_source=lobster-ai",
+    "trustedrouter": "https://trustedrouter.com/docs",
 }
 
 _CONTEXT_LIMIT_DOC_URLS: Dict[str, str] = {
@@ -44,7 +44,7 @@ _CONTEXT_LIMIT_DOC_URLS: Dict[str, str] = {
     "openai": "https://platform.openai.com/docs/models",
     "openrouter": "https://openrouter.ai/docs/limits",
     "nebius": "https://docs.nebius.com/studio/inference",
-    "trustedrouter": "https://trustedrouter.com/docs?utm_source=lobster-ai",
+    "trustedrouter": "https://trustedrouter.com/docs",
 }
 
 

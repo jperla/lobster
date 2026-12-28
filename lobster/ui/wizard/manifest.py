@@ -234,7 +234,7 @@ _PROVIDER_CREDENTIALS: dict[str, list[CredentialField]] = {
         CredentialField(
             key="TRUSTEDROUTER_API_KEY",
             label=h("TrustedRouter API Key"),
-            help_url="https://trustedrouter.com/console/api-keys?utm_source=lobster-ai",
+            help_url="https://trustedrouter.com/console/api-keys",
         ),
     ],
 }

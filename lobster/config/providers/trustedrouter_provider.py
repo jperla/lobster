@@ -41,7 +41,7 @@ logger = logging.getLogger(__name__)
 _BASE_URL = "https://api.trustedrouter.com/v1"
 _DEFAULT_HEADERS = {"X-Title": "Lobster AI"}
 _ENV_VAR = "TRUSTEDROUTER_API_KEY"
-_KEYS_URL = "https://trustedrouter.com/console/api-keys?utm_source=lobster-ai"
+_KEYS_URL = "https://trustedrouter.com/console/api-keys"
 _DEFAULT_MODEL = "anthropic/claude-sonnet-5.5"
 # Text models only, without the long descriptions.
 _CATALOG_PARAMS = {"output_modalities": "text", "view": "compact"}
@@ -487,7 +487,7 @@ class TrustedRouterProvider(ILLMProvider):
             f"Default model: {_DEFAULT_MODEL}\n"
             "Model format: vendor/model-name (e.g., anthropic/claude-sonnet-5.5)\n"
             f"Popular models: {fallback_names}\n"
-            "Browse all models at: https://trustedrouter.com/models?utm_source=lobster-ai\n"
+            "Browse all models at: https://trustedrouter.com/models\n"
         )
 
 
