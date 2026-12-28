@@ -243,6 +243,14 @@ def test_native_field_family_wins_over_provider_hint(hint):
     )
 
 
+@pytest.mark.parametrize("hint", ["openrouter", "trustedrouter"])
+def test_plain_counts_from_an_openai_compatible_gateway_include_the_cache(hint):
+    result = normalize_usage(
+        raw_usage={"input_tokens": 1000, "output_tokens": 100}, provider=hint
+    )
+    assert result.basis == "inclusive"
+
+
 def test_conflicting_native_field_families_are_unknown():
     result = normalize_usage(
         raw_usage={
