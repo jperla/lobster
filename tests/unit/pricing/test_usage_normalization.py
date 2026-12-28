@@ -225,7 +225,7 @@ def test_invalid_aggregate_count_never_guessed(bad):
     ).complete
 
 
-@pytest.mark.parametrize("hint", ["azure", "openai", "openrouter"])
+@pytest.mark.parametrize("hint", ["azure", "openai", "openrouter", "trustedrouter"])
 def test_native_field_family_wins_over_provider_hint(hint):
     result = normalize_usage(
         raw_usage={
